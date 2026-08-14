@@ -1,0 +1,6 @@
+{
+  "name": "Todo List",
+  "description": "Fast and responsive todo list with instant local persistence, task categorizing, and status management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
